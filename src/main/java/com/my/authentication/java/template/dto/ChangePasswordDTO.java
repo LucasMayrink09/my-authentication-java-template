@@ -1,5 +1,6 @@
 package com.my.authentication.java.template.dto;
 
+import com.my.authentication.java.template.security.StrongPassword;
 import jakarta.validation.constraints.NotBlank;
 
 public record ChangePasswordDTO(

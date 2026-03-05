@@ -1,6 +1,7 @@
 package com.my.authentication.java.template.repository;
 
-import org.apache.catalina.User;
+import com.my.authentication.java.template.entity.User;
+import org.springframework.data.jpa.repository.JpaRepository;
 
 import java.util.Optional;
 

@@ -1,5 +1,6 @@
 package com.my.authentication.java.template.dto;
 
+import com.my.authentication.java.template.entity.User;
 import java.time.Instant;
 
 public record UserResponseDTO(

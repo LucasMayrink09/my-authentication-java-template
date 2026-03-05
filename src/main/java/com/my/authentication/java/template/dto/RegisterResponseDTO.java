@@ -1,4 +1,7 @@
 package com.my.authentication.java.template.dto;
 
-public class RegisterResponseDTO {
-}
+public record RegisterResponseDTO(
+        String message,
+        String token
+) {}
+

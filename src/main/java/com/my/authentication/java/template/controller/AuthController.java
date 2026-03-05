@@ -1,5 +1,10 @@
 package com.my.authentication.java.template.controller;
 
+import com.my.authentication.java.template.dto.*;
+import com.my.authentication.java.template.entity.User;
+import com.my.authentication.java.template.service.AuthService;
+import com.my.authentication.java.template.service.JwtService;
+import jakarta.validation.Valid;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;

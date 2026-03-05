@@ -1,6 +1,15 @@
 package com.my.authentication.java.template.controller;
 
+import com.my.authentication.java.template.dto.ChangePasswordDTO;
+import com.my.authentication.java.template.dto.MessageDTO;
+import com.my.authentication.java.template.dto.UserResponseDTO;
+import com.my.authentication.java.template.dto.UserUpdateDTO;
+import com.my.authentication.java.template.entity.User;
+import com.my.authentication.java.template.service.UserService;
+import jakarta.validation.Valid;
 import org.springframework.http.ResponseEntity;
+import org.springframework.security.core.annotation.AuthenticationPrincipal;
+import org.springframework.security.core.userdetails.UserDetails;
 import org.springframework.web.bind.annotation.*;
 
 @RestController

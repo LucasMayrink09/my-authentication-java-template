@@ -1,5 +1,8 @@
 package com.my.authentication.java.template.security;
 
+import com.my.authentication.java.template.entity.User;
+import com.my.authentication.java.template.repository.UserRepository;
+import com.my.authentication.java.template.service.JwtService;
 import jakarta.servlet.FilterChain;
 import jakarta.servlet.ServletException;
 import jakarta.servlet.http.HttpServletRequest;

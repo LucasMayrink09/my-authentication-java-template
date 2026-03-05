@@ -1,5 +1,6 @@
 package com.my.authentication.java.template.security;
 
+import com.my.authentication.java.template.service.RateLimitService;
 import jakarta.servlet.FilterChain;
 import jakarta.servlet.ServletException;
 import jakarta.servlet.http.HttpServletRequest;
